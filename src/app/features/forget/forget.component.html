@@ -1,1 +1,106 @@
-<p>forget works!</p>
+<main
+  dir="rtl"
+  class="flex min-h-screen items-center justify-center bg-[#f8f7f2] px-4 py-10 font-sans"
+>
+  <section
+    class="w-full max-w-lg rounded-[28px] border border-[#e1dfd5] bg-white p-7 shadow-[0_20px_70px_-35px_rgba(30,40,33,0.22)] sm:p-10"
+  >
+    <a
+      routerLink="/auth/login"
+      aria-label="العودة إلى تسجيل الدخول"
+      class="mb-10 flex w-fit items-center gap-3"
+    >
+      <span
+        class="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#3f5b47] text-lg font-bold text-white"
+        >N</span
+      >
+      <span class="text-2xl font-bold tracking-tight text-[#25392d]">Nexora</span>
+    </a>
+
+    @if (isSent()) {
+      <div role="status" class="text-center">
+        <div
+          class="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-[#e8eee7] text-[#3f5b47]"
+          aria-hidden="true"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            class="h-8 w-8"
+          >
+            <path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6" />
+          </svg>
+        </div>
+        <p class="mb-2 text-sm font-semibold text-[#667f69]">تم إرسال الطلب</p>
+        <h1 class="mb-4 text-3xl font-bold text-[#192a21]">تحقق من بريدك الإلكتروني</h1>
+        <p class="mb-8 text-sm leading-7 text-[#707368]">
+          إذا كان البريد مسجلاً لدينا، ستصلك رسالة تحتوي على تعليمات استعادة كلمة المرور.
+        </p>
+        <a
+          routerLink="/auth/login"
+          class="inline-flex w-full justify-center rounded-xl bg-[#3f5b47] px-5 py-4 text-sm font-bold text-white transition hover:bg-[#324a39]"
+          >العودة إلى تسجيل الدخول</a
+        >
+      </div>
+    } @else {
+      <div class="mb-8">
+        <p class="mb-3 text-sm font-semibold text-[#667f69]">استعادة الحساب</p>
+        <h1 class="mb-3 text-3xl font-bold text-[#192a21]">نسيت كلمة المرور؟</h1>
+        <p class="text-sm leading-7 text-[#707368]">
+          أدخل البريد الإلكتروني المرتبط بحسابك وسنرسل لك تعليمات إعادة تعيين كلمة المرور.
+        </p>
+      </div>
+
+      <form [formGroup]="form" (ngSubmit)="submit()" class="space-y-5" novalidate>
+        <div>
+          <label for="email" class="mb-2 block text-sm font-semibold text-[#2c352e]"
+            >البريد الإلكتروني</label
+          >
+          <input
+            id="email"
+            type="email"
+            formControlName="email"
+            autocomplete="email"
+            dir="ltr"
+            placeholder="example@email.com"
+            [attr.aria-invalid]="
+              form.controls.email.touched && form.controls.email.invalid ? 'true' : null
+            "
+            class="w-full rounded-xl border border-[#d9ddd3] bg-white px-4 py-4 text-left text-sm text-[#25392d] outline-none transition placeholder:text-[#a1a398] focus:border-[#667f69] focus:ring-4 focus:ring-[#e8eee7]"
+          />
+          @if (form.controls.email.touched && form.controls.email.hasError('required')) {
+            <p class="mt-2 text-xs font-medium text-[#ac6c5c]">البريد الإلكتروني مطلوب.</p>
+          } @else if (form.controls.email.touched && form.controls.email.hasError('email')) {
+            <p class="mt-2 text-xs font-medium text-[#ac6c5c]">أدخل بريدًا إلكترونيًا صحيحًا.</p>
+          }
+        </div>
+
+        @if (errorMessage()) {
+          <p
+            role="alert"
+            class="rounded-xl bg-[#fbefec] px-4 py-3 text-sm leading-6 text-[#ac6c5c]"
+          >
+            {{ errorMessage() }}
+          </p>
+        }
+
+        <button
+          type="submit"
+          [disabled]="isLoading()"
+          class="w-full rounded-xl bg-[#3f5b47] py-4 text-sm font-bold text-white transition hover:bg-[#324a39] disabled:cursor-not-allowed disabled:opacity-60"
+        >
+          {{ isLoading() ? 'جارٍ إرسال التعليمات...' : 'إرسال تعليمات الاستعادة' }}
+        </button>
+      </form>
+
+      <p class="mt-8 text-center text-sm text-[#707368]">
+        تذكرت كلمة المرور؟
+        <a routerLink="/auth/login" class="font-bold text-[#3f5b47] transition hover:text-[#25392d]"
+          >العودة لتسجيل الدخول</a
+        >
+      </p>
+    }
+  </section>
+</main>

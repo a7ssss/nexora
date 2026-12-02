@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '../../../../node_modules/@angular/router/types/_router_module-chunk';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-auth-page',
+  standalone: true,
+  imports: [RouterOutlet],
   styleUrl: './auth-page.component.css',
   templateUrl: './auth-page.component.html',
 })

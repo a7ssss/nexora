@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
 
 export const routes: Routes = [
-    { path: '', redirectTo: 'login', pathMatch: 'full' },
+    { path: '', redirectTo: 'auth/login', pathMatch: 'full' },
 
 
     {  path: 'auth',
@@ -12,19 +12,31 @@ export const routes: Routes = [
         path: 'login',
         loadComponent: () =>
           import('./features/login/login.component').then(m => m.LoginComponent),
-        title:"Login Pages"
+        title:"Login Page"
       },
       {
         path: 'register',
         loadComponent: () =>
           import('./features/register/register.component').then(m => m.RegisterComponent),
-        title:"Register Pages"
+        title:"Register Page"
       },
       {
-        path: 'forget',
+        path: 'emailConformation',
+        loadComponent: () =>
+          import('./features/confirm-email/confirm-email.component').then(m => m.ConfirmEmailComponent),
+        title:"Confirmation Page"
+      },
+      {
+        path: 'forgetpassword',
         loadComponent: () =>
           import('./features/forget/forget.component').then(m => m.ForgetComponent),    
-        title:"Forget Pages"
+        title:"Forget Page"
+      },
+      {
+        path: 'resetpassword',
+        loadComponent: () =>
+          import('./features/reset-password/reset-password.component').then(m => m.ResetPasswordComponent),    
+        title:"Reset Page"
       },
     ],
   },

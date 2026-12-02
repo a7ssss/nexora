@@ -1,1 +1,483 @@
-<p>register works!</p>
+<main
+  dir="rtl"
+  class="flex min-h-screen items-center justify-center bg-[#f8f7f2] px-4 py-8 font-sans sm:px-8 lg:px-12"
+>
+  @if (step() === 1) {
+    <!-- Step 1: Register Page -->
+    <div
+      class="grid w-full max-w-6xl grid-cols-1 overflow-hidden rounded-[28px] border border-[#e1dfd5] bg-white shadow-[0_20px_70px_-35px_rgba(30,40,33,0.22)] lg:grid-cols-2"
+    >
+      <!-- Right: Brand Section -->
+      <section
+        class="relative flex min-h-[350px] flex-col justify-between overflow-hidden bg-[#e8eee7] p-8 sm:p-12 lg:min-h-[680px]"
+      >
+        <!-- Brand Header -->
+        <div class="relative z-10 flex items-center gap-3">
+          <div
+            class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#3f5b47] text-white"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              class="h-7 w-7"
+            >
+              <path d="M12 21c0-6 2-10 8-15-1 8-3 13-8 15Z" />
+              <path d="M12 21c0-5-2-9-7-12 0 7 2 11 7 12Z" />
+              <path d="M12 21v-8" />
+            </svg>
+          </div>
+          <span class="text-2xl font-bold tracking-tight text-[#25392d]">Nexora</span>
+        </div>
+
+        <!-- Main Content -->
+        <div class="relative z-10 mt-8 mb-auto max-w-md">
+          <div
+            class="mb-6 flex w-fit items-center gap-2 rounded-full border border-[#bccdbd] bg-white/60 px-4 py-2"
+          >
+            <span class="h-2 w-2 rounded-full bg-[#667f69]"></span>
+            <span class="text-xs font-semibold text-[#3f5b47]">بداية جديدة، بإمكانيات أكبر</span>
+          </div>
+
+          <h1 class="mb-6 text-4xl font-bold leading-[1.6] text-[#192a21] sm:text-5xl">
+            كل بداية
+            <span class="block text-[#3f5b47]">تستحق أن تكون مميزة.</span>
+          </h1>
+
+          <p class="max-w-sm text-sm leading-9 text-[#565b52] sm:text-base">
+            أنشئ حسابك في Nexora واستمتع بتجربة مصممة بعناية لتجعل رحلتك أكثر سهولة وراحة.
+          </p>
+        </div>
+
+        <!-- Botanical Illustration -->
+        <div
+          class="pointer-events-none absolute bottom-[calc(var(--spacing)*21)] left-0 flex h-[330px] w-full items-end justify-center opacity-[30%]"
+        >
+          <svg
+            viewBox="0 0 440 340"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-full w-full"
+            preserveAspectRatio="xMidYMax meet"
+          >
+            <path
+              d="M205 340C210 270 205 210 225 145C235 110 260 70 295 35"
+              stroke="#3f5b47"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M210 290C180 245 145 205 95 185"
+              stroke="#667f69"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+            <path
+              d="M216 230C255 205 300 195 355 190"
+              stroke="#667f69"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+            <path
+              d="M220 175C190 140 180 105 185 65"
+              stroke="#3f5b47"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+            <path
+              d="M295 35C300 0 355 -5 374 20C360 55 318 59 295 35Z"
+              fill="#8da58f"
+              fill-opacity=".65"
+              stroke="#3f5b47"
+              stroke-width="1.5"
+            />
+            <path
+              d="M95 185C60 150 20 155 15 185C40 215 75 215 95 185Z"
+              fill="#bccdbd"
+              fill-opacity=".8"
+              stroke="#667f69"
+              stroke-width="1.5"
+            />
+            <path
+              d="M355 190C375 150 420 145 432 175C415 210 380 215 355 190Z"
+              fill="#8da58f"
+              fill-opacity=".6"
+              stroke="#3f5b47"
+              stroke-width="1.5"
+            />
+            <path
+              d="M185 65C150 35 120 45 115 75C140 100 170 95 185 65Z"
+              fill="#bccdbd"
+              fill-opacity=".8"
+              stroke="#667f69"
+              stroke-width="1.5"
+            />
+            <path
+              d="M205 290C170 265 130 270 120 300C150 325 185 320 205 290Z"
+              fill="#8da58f"
+              fill-opacity=".55"
+              stroke="#3f5b47"
+              stroke-width="1.5"
+            />
+            <path
+              d="M295 35L350 22M95 185L35 185M355 190L415 180M185 65L130 65"
+              stroke="#3f5b47"
+              stroke-width="1"
+              stroke-linecap="round"
+            />
+            <path
+              d="M225 145C260 125 290 120 325 125"
+              stroke="#667f69"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+            <path
+              d="M325 125C335 95 365 90 380 110C365 135 345 138 325 125Z"
+              fill="#d6e0d5"
+              stroke="#667f69"
+              stroke-width="1.5"
+            />
+            <path d="M75 340H370" stroke="#bccdbd" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class="relative z-10 flex items-center justify-between border-t border-[#bccdbd] pt-5">
+          <span class="text-xs font-medium text-[#565b52]">© 2026 Nexora</span>
+          <span class="flex items-center gap-2 text-xs text-[#667f69]">
+            <span class="h-1.5 w-1.5 rounded-full bg-[#667f69]"></span>
+            Simplicity in every detail.
+          </span>
+        </div>
+      </section>
+
+      <!-- Left: Register Form -->
+      <section
+        class="flex items-center justify-center bg-white px-6 py-10 sm:px-12 sm:py-14 lg:px-14"
+      >
+        <div class="mx-auto w-full max-w-md">
+          <!-- Heading -->
+          <div class="mb-9">
+            <span class="mb-3 block text-sm font-semibold tracking-wide text-[#667f69]">
+              انضم إلى Nexora
+            </span>
+            <h2 class="mb-3 text-3xl font-bold text-[#1e2821]">إنشاء حساب جديد</h2>
+            <p class="text-sm leading-7 text-[#707368]">
+              أدخل بياناتك التالية لإنشاء حسابك والبدء في رحلتك معنا.
+            </p>
+          </div>
+
+          <!-- Form -->
+          <form [formGroup]="registerForm" (ngSubmit)="onSubmit()" class="space-y-5" novalidate>
+            <!-- First & Last Name -->
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div>
+                <label class="mb-2 block text-sm font-semibold text-[#40473f]">الاسم الأول</label>
+                <input
+                  formControlName="firstName"
+                  type="text"
+                  placeholder="أحمد"
+                  autocomplete="given-name"
+                  class="w-full rounded-xl border border-[#e1dfd5] bg-[#f8f7f2] px-4 py-3.5 text-sm text-[#2c352e] outline-none transition-all placeholder:text-[#99988c] focus:border-[#667f69] focus:bg-white focus:ring-4 focus:ring-[#e8eee7]"
+                  [class.!border-[#ac6c5c]]="
+                    registerForm.controls.firstName.touched &&
+                    registerForm.controls.firstName.invalid
+                  "
+                />
+                @if (
+                  registerForm.controls.firstName.touched && registerForm.controls.firstName.invalid
+                ) {
+                  <p class="mt-2 text-xs text-[#9b594a]">
+                    @if (registerForm.controls.firstName.errors?.['required']) {
+                      First Name Required.
+                    } @else if (registerForm.controls.firstName.errors?.['minlength']) {
+                      First Name Must Have 3 Characters At Least.
+                    }
+                  </p>
+                }
+              </div>
+
+              <div>
+                <label class="mb-2 block text-sm font-semibold text-[#40473f]">الاسم الأخير</label>
+                <input
+                  formControlName="lastName"
+                  type="text"
+                  placeholder="محمد"
+                  autocomplete="family-name"
+                  class="w-full rounded-xl border border-[#e1dfd5] bg-[#f8f7f2] px-4 py-3.5 text-sm text-[#2c352e] outline-none transition-all placeholder:text-[#99988c] focus:border-[#667f69] focus:bg-white focus:ring-4 focus:ring-[#e8eee7]"
+                  [class.!border-[#ac6c5c]]="
+                    registerForm.controls.lastName.touched && registerForm.controls.lastName.invalid
+                  "
+                />
+                @if (
+                  registerForm.controls.lastName.touched && registerForm.controls.lastName.invalid
+                ) {
+                  <p class="mt-2 text-xs text-[#9b594a]">
+                    @if (registerForm.controls.lastName.errors?.['required']) {
+                      Last Name Required.
+                    } @else if (registerForm.controls.lastName.errors?.['minlength']) {
+                      Last Name Must Have 3 Characters At Least.
+                    }
+                  </p>
+                }
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div>
+              <label class="mb-2 block text-sm font-semibold text-[#40473f]"
+                >البريد الإلكتروني</label
+              >
+              <div class="relative">
+                <svg
+                  class="absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#99988c]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                >
+                  <rect x="3" y="5" width="18" height="14" rx="3" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                <input
+                  formControlName="email"
+                  type="email"
+                  placeholder="example@email.com"
+                  autocomplete="email"
+                  dir="ltr"
+                  class="w-full rounded-xl border border-[#e1dfd5] bg-[#f8f7f2] py-3.5 pl-4 pr-12 text-left text-sm text-[#2c352e] outline-none transition-all placeholder:text-[#99988c] focus:border-[#667f69] focus:bg-white focus:ring-4 focus:ring-[#e8eee7]"
+                  [class.!border-[#ac6c5c]]="
+                    registerForm.controls.email.touched && registerForm.controls.email.invalid
+                  "
+                />
+              </div>
+              @if (registerForm.controls.email.touched && registerForm.controls.email.invalid) {
+                <p class="mt-2 text-xs text-[#9b594a]">
+                  @if (registerForm.controls.email.errors?.['required']) {
+                    Email Is Required.
+                  } @else if (registerForm.controls.email.errors?.['email']) {
+                    Check your Email
+                  }
+                </p>
+              }
+            </div>
+
+            <!-- Password -->
+            <div>
+              <label class="mb-2 block text-sm font-semibold text-[#40473f]">كلمة المرور</label>
+              <div class="relative">
+                <svg
+                  class="absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#99988c]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                >
+                  <rect x="4" y="10" width="16" height="11" rx="2" />
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                </svg>
+                <input
+                  formControlName="password"
+                  [type]="showPassword ? 'text' : 'password'"
+                  placeholder="••••••••"
+                  autocomplete="new-password"
+                  dir="ltr"
+                  class="w-full rounded-xl border border-[#e1dfd5] bg-[#f8f7f2] py-3.5 pl-12 pr-12 text-left text-sm text-[#2c352e] outline-none transition-all placeholder:text-[#99988c] focus:border-[#667f69] focus:bg-white focus:ring-4 focus:ring-[#e8eee7]"
+                  [class.!border-[#ac6c5c]]="
+                    registerForm.controls.password.touched && registerForm.controls.password.invalid
+                  "
+                />
+                <button
+                  type="button"
+                  (click)="showPassword = !showPassword"
+                  class="absolute left-4 top-1/2 -translate-y-1/2 text-[#99988c] transition hover:text-[#3f5b47]"
+                >
+                  @if (showPassword) {
+                    <svg
+                      class="h-5 w-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    >
+                      <path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8" />
+                      <path d="M9.9 5.2A11 11 0 0 1 12 5c5 0 9 7 9 7a16 16 0 0 1-3 3.7" />
+                      <path d="M6.2 6.2C4.2 7.5 3 10 3 12c0 0 4 7 9 7a9 9 0 0 0 3-.5" />
+                    </svg>
+                  } @else {
+                    <svg
+                      class="h-5 w-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    >
+                      <path d="M2.5 12s3.5-7 9.5-7 9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                  }
+                </button>
+              </div>
+              @if (
+                registerForm.controls.password.touched && registerForm.controls.password.invalid
+              ) {
+                <p class="mt-2 text-xs text-[#9b594a]">
+                  @if (registerForm.controls.password.errors?.['required']) {
+                    Password Required.
+                  } @else if (registerForm.controls.password.errors?.['pattern']) {
+                    Password Must Have 9 Characters At Least.
+                  }
+                </p>
+              }
+            </div>
+
+            <!-- Confirm Password -->
+            <div>
+              <label class="mb-2 block text-sm font-semibold text-[#40473f]"
+                >تأكيد كلمة المرور</label
+              >
+              <div class="relative">
+                <svg
+                  class="absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#99988c]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                >
+                  <rect x="4" y="10" width="16" height="11" rx="2" />
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                  <path d="m9 15 2 2 4-4" />
+                </svg>
+                <input
+                  formControlName="confirmPassword"
+                  [type]="showConfirmPassword ? 'text' : 'password'"
+                  placeholder="أعد كتابة كلمة المرور"
+                  autocomplete="new-password"
+                  dir="ltr"
+                  class="w-full rounded-xl border border-[#e1dfd5] bg-[#f8f7f2] py-3.5 pl-12 pr-12 text-left text-sm text-[#2c352e] outline-none transition-all placeholder:text-[#99988c] focus:border-[#667f69] focus:bg-white focus:ring-4 focus:ring-[#e8eee7]"
+                  [class.!border-[#ac6c5c]]="
+                    registerForm.controls.confirmPassword.touched &&
+                    registerForm.controls.confirmPassword.invalid
+                  "
+                />
+                <button
+                  type="button"
+                  (click)="showConfirmPassword = !showConfirmPassword"
+                  class="absolute left-4 top-1/2 -translate-y-1/2 text-[#99988c] transition hover:text-[#3f5b47]"
+                >
+                  @if (showConfirmPassword) {
+                    <svg
+                      class="h-5 w-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    >
+                      <path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8" />
+                      <path d="M9.9 5.2A11 11 0 0 1 12 5c5 0 9 7 9 7a16 16 0 0 1-3 3.7" />
+                      <path d="M6.2 6.2C4.2 7.5 3 10 3 12c0 0 4 7 9 7a9 9 0 0 0 3-.5" />
+                    </svg>
+                  } @else {
+                    <svg
+                      class="h-5 w-5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                    >
+                      <path d="M2.5 12s3.5-7 9.5-7 9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                  }
+                </button>
+              </div>
+              @if (registerForm.controls.confirmPassword.touched) {
+                <p class="mt-2 text-xs text-[#9b594a]">
+                  @if (registerForm.controls.confirmPassword.errors?.['required']) {
+                    Confirmation Is Required.
+                  } @else if (registerForm.errors?.['passMisMatch']) {
+                    Password Dosen't Match.
+                  }
+                </p>
+              }
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              class="group mt-3 flex w-full items-center justify-center gap-3 rounded-xl bg-[#3f5b47] px-6 py-4 text-sm font-bold text-white shadow-[0_8px_20px_-8px_rgba(63,91,71,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#324a39] active:translate-y-0"
+            >
+              إنشاء حساب
+              <svg
+                class="h-5 w-5 transition-transform duration-300 group-hover:-translate-x-1"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M19 12H5m7 7-7-7 7-7" />
+              </svg>
+            </button>
+          </form>
+
+          <!-- Login Link -->
+          <div class="mt-8 text-center">
+            <p class="text-sm text-[#707368]">
+              لديك حساب بالفعل؟
+              <a
+                routerLink="/auth/login"
+                class="font-bold text-[#3f5b47] transition hover:text-[#25392d]"
+              >
+                تسجيل الدخول
+              </a>
+            </p>
+          </div>
+
+          <!-- Footer -->
+          <p class="mt-8 text-center text-xs leading-6 text-[#99988c]">
+            بإنشاء حسابك، فإنك توافق على شروط الاستخدام وسياسة الخصوصية.
+          </p>
+        </div>
+      </section>
+    </div>
+  } @else {
+    <!-- Step 2: Check Your Email -->
+    <section class="flex min-h-[calc(100vh-4rem)] w-full items-center justify-center">
+      <div
+        class="mx-auto w-full max-w-md rounded-[28px] border border-[#e1dfd5] bg-white px-6 py-12 text-center shadow-[0_20px_70px_-35px_rgba(30,40,33,0.22)] sm:px-10"
+      >
+        <div
+          class="mx-auto mb-8 flex h-24 w-24 items-center justify-center rounded-[28px] bg-[#e8eee7]"
+        >
+          <svg
+            class="h-12 w-12 text-[#3f5b47]"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <rect x="3" y="5" width="18" height="14" rx="3" />
+            <path d="m3 8 9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <h2 class="mb-3 text-3xl font-bold text-[#192a21]">تحقق من بريدك الإلكتروني</h2>
+
+        <p class="mb-5 text-sm leading-7 text-[#707368]">أرسلنا رابط التأكيد إلى</p>
+
+        <p
+          dir="ltr"
+          class="mx-auto mb-6 w-fit max-w-full truncate rounded-full border border-[#e1dfd5] bg-[#f8f7f2] px-5 py-2 text-sm font-semibold text-[#25392d]"
+        >
+          {{ registerForm.controls.email.value }}
+        </p>
+
+        <p class="text-sm leading-8 text-[#565b52]">
+          افتح بريدك وأكّد حسابك من الرسالة، وإذا لم تجدها فابحث في
+          <b class="font-semibold text-[#25392d]">الرسائل غير المرغوب فيها (Spam)</b>.
+        </p>
+      </div>
+    </section>
+  }
+</main>
